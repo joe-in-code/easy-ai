@@ -25,6 +25,6 @@ This project is decoupled from specific IDE SDKs. It uses the `openai` client li
 
 ## Session Hand-off
 To allow a new LLM session to pick up exactly where this one left off, refer to:
-- `.cursor/rules/project-handover.mdc`: Contains the core logic, tech stack, and current state.
+- `HANDOVER.md`: Contains the core logic, tech stack, and current state.
 - `HISTORY.md`: Tracks the evolution of versions and features.
 
