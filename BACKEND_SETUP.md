@@ -20,7 +20,11 @@ npm run dev
 
 The server will run on `http://localhost:3001`.
 
-## How it Works
-- The frontend sends the user's prompt to the Node.js server.
-- The server calls OpenRouter with a system prompt that enforces a JSON response format.
-- The response includes conversational text and "UI Blocks" (charts, tables, steering) which are rendered dynamically in the GenUI-Architect canvas.
+## Decoupled Architecture
+This project is decoupled from specific IDE SDKs. It uses the `openai` client library to interact with OpenRouter directly.
+
+## Session Hand-off
+To allow a new LLM session to pick up exactly where this one left off, refer to:
+- `.cursor/rules/project-handover.mdc`: Contains the core logic, tech stack, and current state.
+- `HISTORY.md`: Tracks the evolution of versions and features.
+
